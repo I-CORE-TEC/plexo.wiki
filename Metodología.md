@@ -79,6 +79,11 @@ Además, cada Issue lleva el label del módulo al que pertenece:
 | M2 — Mesa de Entradas (ticketera) | `m2-mesa-entradas` |
 | M3 — Auditoría Médica y Autorizaciones | `m3-autorizaciones` |
 | M4 — Liquidaciones y Reintegros | `m4-liquidaciones` |
+| M5 — Integración / Discapacidad | `m5-discapacidad` |
+| M6 — Compras y Suministros | `m6-compras` |
+| M7 — Estadísticas | `m7-estadisticas` |
+| M8 — Administración, Contabilidad y Finanzas | `m8-administracion` |
+| M9 — Legales | `m9-legales` |
 
 **Ciclo de vida de un Issue (columnas del tablero)**
 
