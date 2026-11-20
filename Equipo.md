@@ -31,6 +31,11 @@
 | 📥 **Mesa de Entradas** | Tipos de trámite, circuito de recepción y respuesta al afiliado | A designar | A designar |
 | 🩺 **Auditoría Médica** | Criterios de autorización, validaciones y excepciones | A designar | A designar |
 | 💵 **Liquidaciones / Tesorería** | Facturación de prestadores, débitos, reintegros y pagos | A designar | A designar |
+| ♿ **Integración / Discapacidad** | Prestaciones por discapacidad e integración, documentación y circuito actual | A designar | A designar |
+| 📦 **Compras y Suministros** | Pedidos, compras, proveedores e insumos | A designar | A designar |
+| 📊 **Estadísticas** | Indicadores y reportes que necesita la gestión | A designar | A designar |
+| 🏦 **Administración, Contabilidad y Finanzas** | Circuitos administrativos, contables y financieros | A designar | A designar |
+| ⚖️ **Legales** | Temas, reclamos y expedientes legales | A designar | A designar |
 
 ---
 
