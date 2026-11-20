@@ -11,7 +11,7 @@
 | | |
 |---|---|
 | 🟡 **Estado actual** | **Inicio — Kick off.** Alineación de objetivos, equipo y forma de trabajo. |
-| 🏁 **Próximo hito** | [Kick Off](Kick-Off) y confirmación por email de los acuerdos y de los 8 puntos críticos. |
+| 🏁 **Próximo hito** | [Kick Off](Kick-Off) y confirmación por email de los acuerdos y de los 10 puntos críticos. |
 | 📅 **Última actualización** | 20 de noviembre de 2026 — documentación viva, se actualiza al cierre de cada versión. |
 
 ---
@@ -23,7 +23,7 @@
 | 🏁 [**Kick Off**](Kick-Off) | Objetivos, diagnóstico, alcance y definiciones críticas para arrancar |
 | 👥 [**Equipo**](Equipo) | Quién es quién, cómo se toman decisiones y quién aprueba cada etapa |
 | ⚙️ [**Metodología**](Metodología) | Paquete de horas, etapas, confirmación por email y reglas de trabajo |
-| 🧩 [**Iniciativas**](Iniciativas) | Cada módulo con su estado y el acceso a su documentación funcional |
+| 🧩 [**Iniciativas**](Iniciativas) | Los nueve módulos con su estado y el acceso a su documentación funcional |
 | ⏳ [**Pendientes de OSTEL**](Pendientes-de-OSTEL) | Información y confirmaciones que el proyecto espera de OSTEL |
 
 ---
