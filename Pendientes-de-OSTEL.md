@@ -22,6 +22,8 @@
 | P-04 | Definir la prioridad de módulos | Alcance de la Versión 001 | Referente institucional | Kick off | — | 🔴 |
 | P-05 | Definir el repositorio seguro para archivos con datos personales | Intercambio de padrones (Ley 25.326) | Referente institucional | Kick off | — | 🔴 |
 | P-06 | Confirmar el paquete de horas inicial | Validar estimaciones contra el saldo | Referente institucional | Kick off | — | 🔴 |
+| P-18 | Validar la documentación parcial entregada de los módulos 1 a 4 | Cerrar las propuestas y poder estimar | Referente institucional | Presentación de las propuestas | — | 🔴 |
+| P-19 | Definir el orden de relevamiento y una fecha de entrega de documentación para cada módulo del 5 al 9 | Planificar las próximas versiones | Referente institucional | Kick off | — | 🔴 |
 
 ## M1 — Padrón, Afiliaciones y Aportes
 
@@ -53,6 +55,36 @@
 | ID | Qué se necesita | Para qué | Responsable OSTEL | Primer pedido | Escalado | Estado |
 |---|---|---|---|---|---|:-:|
 | P-17 | Documentación pendiente listada en el documento funcional de M4 | Cerrar la propuesta de M4 | Liquidaciones / Tesorería | Presentación de la propuesta | — | 🔴 |
+
+## M5 — Integración / Discapacidad
+
+| ID | Qué se necesita | Para qué | Responsable OSTEL | Primer pedido | Escalado | Estado |
+|---|---|---|---|---|---|:-:|
+| P-20 | Documentación del módulo: circuito actual, normativa, formularios, reportes y ejemplos sin datos personales | Relevar y definir el alcance | A designar | Kick off | — | 🔴 |
+
+## M6 — Compras y Suministros
+
+| ID | Qué se necesita | Para qué | Responsable OSTEL | Primer pedido | Escalado | Estado |
+|---|---|---|---|---|---|:-:|
+| P-21 | Documentación del módulo: circuito actual, normativa, formularios, reportes y ejemplos sin datos personales | Relevar y definir el alcance | A designar | Kick off | — | 🔴 |
+
+## M7 — Estadísticas
+
+| ID | Qué se necesita | Para qué | Responsable OSTEL | Primer pedido | Escalado | Estado |
+|---|---|---|---|---|---|:-:|
+| P-22 | Listado de indicadores y reportes que se usan hoy o que se necesitan, con su frecuencia y destinatario | Relevar y definir el alcance | A designar | Kick off | — | 🔴 |
+
+## M8 — Administración, Contabilidad y Finanzas
+
+| ID | Qué se necesita | Para qué | Responsable OSTEL | Primer pedido | Escalado | Estado |
+|---|---|---|---|---|---|:-:|
+| P-23 | Documentación del módulo: circuitos administrativos, contables y financieros, plan de cuentas, reportes y ejemplos sin datos personales | Relevar y definir el alcance | A designar | Kick off | — | 🔴 |
+
+## M9 — Legales
+
+| ID | Qué se necesita | Para qué | Responsable OSTEL | Primer pedido | Escalado | Estado |
+|---|---|---|---|---|---|:-:|
+| P-24 | Documentación del módulo: tipos de temas legales, circuito actual, plazos y ejemplos sin datos personales | Relevar y definir el alcance | A designar | Kick off | — | 🔴 |
 
 ---
 
