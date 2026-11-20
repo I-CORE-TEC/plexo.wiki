@@ -54,24 +54,29 @@
 
 ## 3. Alcance propuesto
 
-El trabajo previo con OSTEL dio como resultado una propuesta organizada en **cuatro módulos** sobre PLEXO. En el kick off se confirma esta base y se define **con qué módulo arranca la Versión 001**. El detalle y la documentación funcional de cada uno están en [Iniciativas](Iniciativas).
+OSTEL pidió **nueve módulos** sobre PLEXO. Hoy hay documentación funcional **parcial** de los módulos 1 a 4, con validaciones pendientes, y **falta la documentación** de los módulos 5 a 9. En el kick off se confirma este mapa, el orden de relevamiento y **con qué módulo arranca la Versión 001**. El estado y la documentación de cada uno están en [Iniciativas](Iniciativas).
 
-| Módulo | Qué cubre |
-|---|---|
-| 👥 **M1 — Padrón, Afiliaciones y Aportes** | Padrón como historial de movimientos, grupo familiar, circuito de Futuros Afiliados y cierre mensual, importación del padrón actual y proceso de bajas. |
-| 🎫 **M2 — Mesa de Entradas (ticketera)** | Puerta única de entrada y salida de trámites: estados, bandejas por área, escalamiento y seguimiento. Los trámites de afiliados y el soporte de uso de PLEXO son tipos de ticket sobre el mismo motor. |
-| 🩺 **M3 — Auditoría Médica y Autorizaciones** | Prácticas, internaciones, medicamentos de alto costo, prótesis y discapacidad, con paso por Auditoría Administrativa, Médica, Servicio Social y Gerencia. |
-| 💵 **M4 — Liquidaciones y Reintegros** | Recepción de facturas, débitos, reintegros a afiliados con su documentación, aprobación y pase a pago. |
+| # | Módulo | Qué cubre | Documentación |
+|:-:|---|---|---|
+| 1 | 👥 **Padrón, Afiliaciones y Aportes** | Padrón como historial de movimientos, grupo familiar, circuito de Futuros Afiliados y cierre mensual, importación del padrón actual y proceso de bajas. | 🟠 Parcial — validación pendiente |
+| 2 | 🎫 **Mesa de Entradas** | Puerta única de entrada y salida de trámites: estados, bandejas por área, escalamiento y seguimiento. | 🟠 Parcial — validación pendiente |
+| 3 | 🩺 **Auditoría Médica** | Prácticas, internaciones, medicamentos de alto costo y prótesis, con paso por Auditoría Administrativa, Médica, Servicio Social y Gerencia. | 🟠 Parcial — validación pendiente |
+| 4 | 💵 **Liquidaciones y Reintegros** | Recepción de facturas, débitos, reintegros a afiliados con su documentación, aprobación y pase a pago. | 🟠 Parcial — validación pendiente |
+| 5 | ♿ **Integración / Discapacidad** | Prestaciones por discapacidad e integración escolar. | 🔴 Sin documentación |
+| 6 | 📦 **Compras y Suministros** | Pedidos, compras, proveedores e insumos. | 🔴 Sin documentación |
+| 7 | 📊 **Estadísticas** | Indicadores y reportes de gestión. | 🔴 Sin documentación |
+| 8 | 🏦 **Administración, Contabilidad y Finanzas** | Circuitos administrativos, contables y financieros. | 🔴 Sin documentación |
+| 9 | ⚖️ **Legales** | Temas, reclamos y expedientes legales. | 🔴 Sin documentación |
+
+El alcance de los módulos 5 a 9 se define recién cuando OSTEL entregue su documentación; hasta entonces la descripción es orientativa.
 
 <details>
-<summary><strong>⚠️ Fuera del alcance inicial (se cotiza aparte si se necesita)</strong></summary>
+<summary><strong>⚠️ Fuera del alcance actual (se estima aparte si aparece en el relevamiento)</strong></summary>
 
-- Recaudación, débitos automáticos y conciliación bancaria.
 - Intercambio en línea con ARCA, ANSES y la Superintendencia de Servicios de Salud.
 - Portal del afiliado y portal de prestadores.
 - Base de conocimiento, bots y WhatsApp Business.
 - Lectura automática de documentos (OCR).
-- Circuito completo de Integración Escolar, Compras, retenciones y SUR.
 
 </details>
 
@@ -99,7 +104,8 @@ El proyecto sigue la metodología definida en [Metodología](Metodología):
 
 - [ ] Presentar al equipo de ICORE y conocer a los referentes de OSTEL.
 - [ ] Validar el diagnóstico y los objetivos del proyecto.
-- [ ] Confirmar los cuatro módulos propuestos y lo que queda fuera del alcance inicial.
+- [ ] Confirmar el mapa de nueve módulos, el estado de su documentación y lo que queda fuera del alcance actual.
+- [ ] Acordar el orden de relevamiento de los módulos 5 a 9.
 - [ ] Definir el módulo con el que arranca la Versión 001.
 - [ ] Acordar la metodología: paquete de horas, GitHub y confirmación por email.
 - [ ] Acordar las casillas de email oficiales de ambas partes.
@@ -117,13 +123,15 @@ El proyecto sigue la metodología definida en [Metodología](Metodología):
 | # | Punto | Por qué importa |
 |:-:|---|---|
 | **1** | 🔑 **Referente institucional** | Persona de OSTEL con autoridad de aprobación final y rol de nexo con ICORE. Es quien confirma por email propuestas, estimaciones y cambios. |
-| **2** | 👥 **Referentes por área** | Una persona por área (Afiliaciones, Mesa de Entradas, Auditoría Médica, Liquidaciones / Tesorería) que aclare reglas de negocio y valide los flujos de su área. |
+| **2** | 👥 **Referentes por módulo** | Una persona por cada uno de los nueve módulos que aclare reglas de negocio, entregue la documentación y valide los flujos de su área. |
 | **3** | 📧 **Casillas oficiales de email** | Qué direcciones envían requerimientos y cuáles aprueban. Un email desde otra casilla no se toma como aprobación. |
 | **4** | 🔢 **Prioridad de módulos** | Con qué módulo arranca la Versión 001 y el orden de los siguientes, según urgencia operativa. |
 | **5** | 📖 **Diccionario de datos del sistema actual** | Significado de los códigos sin descripción (motivos de baja, tipo de documento, estado civil, vínculo familiar, entre otros). Sin esto no se puede migrar el padrón. |
 | **6** | 🗃️ **Fuente oficial del padrón y de las bajas** | Cuál archivo prevalece cuando hay diferencias, y una exportación de los afiliados en trámite (Futuros Afiliados), que hoy no viene en ningún archivo. |
 | **7** | 🔒 **Canal seguro para datos personales** | Los archivos con datos de afiliados se intercambian solo por un repositorio seguro acordado, nunca por mensajería (Ley 25.326 de Protección de Datos Personales). |
 | **8** | ⏱️ **Paquete de horas inicial** | Cantidad de horas contratadas para empezar, de modo que cada estimación se pueda validar contra el saldo disponible. |
+| **9** | ✅ **Validación de la documentación de los módulos 1 a 4** | La documentación parcial de Padrón, Mesa de Entradas, Auditoría Médica y Liquidaciones tiene validaciones pendientes. Sin ellas no se pueden cerrar las propuestas ni estimar. |
+| **10** | 📂 **Documentación de los módulos 5 a 9** | Integración / Discapacidad, Compras y Suministros, Estadísticas, Administración, Contabilidad y Finanzas, y Legales no tienen documentación todavía. Se acuerda una fecha de entrega por módulo; hasta recibirla no se puede analizar, proponer ni estimar. |
 
 > Estas definiciones son **críticas** para evitar bloqueos al inicio y permitir una planificación realista de la primera versión. Su estado se sigue en [Pendientes de OSTEL](Pendientes-de-OSTEL).
 
@@ -134,6 +142,6 @@ El proyecto sigue la metodología definida en [Metodología](Metodología):
 | # | Paso | Detalle |
 |:-:|---|---|
 | **1** | 📝 **Publicar la minuta** | ICORE publica la minuta del kick off en esta wiki y la envía por email a los referentes de OSTEL. |
-| **2** | 📧 **Confirmar por email** | OSTEL responde el email confirmando acuerdos, referentes, casillas oficiales y los 8 puntos. |
+| **2** | 📧 **Confirmar por email** | OSTEL responde el email confirmando acuerdos, referentes, casillas oficiales y los 10 puntos. |
 | **3** | 📆 **Planificar la Versión 001** | Acordar alcance y compromisos de la primera versión sobre el módulo priorizado. |
 | **4** | 🚀 **Iniciar el ciclo** | Arrancar la primera versión con el backlog priorizado y aprobado por email. |
